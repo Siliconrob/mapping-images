@@ -24,7 +24,7 @@
     "@hapi/hoek": "^11.0.8",
     "@hapi/pez": "^6.1.4",
     "@hapi/wreck": "^18.1.4",
-    "@hapi/b64": "^6.0.1",
+    "@hapi/b64": "^6.0.2",
     "@hapi/nigel": "^5.0.1",
     "@hapi/vise": "^5.0.1",
     "@aws-sdk/client-s3": "^3.1193.0",
