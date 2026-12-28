@@ -19,7 +19,7 @@
     "@hapipal/haute-couture": "^4.3.1",
     "@hapi/subtext": "^8.1.6",
     "@hapi/bourne": "^4.0.1",
-    "@hapi/content": "^6.0.3",
+    "@hapi/content": "^6.0.4",
     "@hapi/file": "^3.0.1",
     "@hapi/hoek": "^11.0.7",
     "@hapi/pez": "^6.1.4",
